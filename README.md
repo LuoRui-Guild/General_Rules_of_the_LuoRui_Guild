@@ -11,7 +11,9 @@ The Luorui Guild is a gaming group born on 13 August 2026, aiming to create valu
 
 1.落蕊公会（LuoRuiGuild，简称LRG）
 
-2.实体标识在未正式确定前，以前制白旗为公会旗帜，实体标识未正式确定，公会旗帜配方将会在之后告知
+2.实体标识在未正式确定前，在非 2b2t.org 上的活动组织，\
+统一使用无限原力旗帜或原公会制白旗，实体标识（方块标识或其他标识）同理，\
+非 2b2t.org 上的活动服务器，使用无限原力实体标识
 
 ## 活动范围
 
